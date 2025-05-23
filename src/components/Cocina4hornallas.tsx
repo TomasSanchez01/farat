@@ -31,7 +31,7 @@ const Cocina4Hornallas = () => {
     <div>
       <Navbar />
       <ProductDetail product={producto4Hornallas} />
-      <Footer></Footer>
+      <Footer />
     </div>
   );
 };

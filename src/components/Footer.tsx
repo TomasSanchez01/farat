@@ -2,7 +2,7 @@ import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-10 px-6 md:px-16">
+    <footer className="bg-gray-950 text-white py-10 px-6 md:px-16">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
         {/* Logo + redes */}
         <div className="flex flex-col items-start space-y-6">
