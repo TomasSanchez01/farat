@@ -14,7 +14,7 @@ const producto4Hornallas = {
   ],
   specs: [
     "Medidas: 60cm x 85cm x 60cm",
-    "Material: Acero inoxidable",
+    "Material: Acero inoxidable    ",
     "Quemadores: 4 quemadores industriales",
     "Horno: Con visor y termómetro frontal",
   ],
