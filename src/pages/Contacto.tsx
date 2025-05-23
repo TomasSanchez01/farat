@@ -70,7 +70,7 @@ const Contacto = () => {
 
             <button
               type="submit"
-              className="bg-black text-white py-3 px-6 rounded-md hover:bg-neutral-800 transition md:col-span-2"
+              className="bg-[#22272B] text-white py-3 px-6 rounded-md hover:bg-neutral-800 transition md:col-span-2"
             >
               Enviar consulta
             </button>
