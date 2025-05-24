@@ -1,11 +1,13 @@
 import { Link, useLocation } from "react-router-dom";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 
 const Navbar = () => {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const [subOpen, setSubOpen] = useState(false);
+  const [productsOpen, setProductsOpen] = useState(false);
+  const closeTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const navItems = [
     { path: "/", label: "Inicio" },
@@ -20,14 +22,14 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-[#1C1C1C] shadow-md z-50">
+    <nav className="fixed top-0 left-0 w-full bg-gray-950 shadow-md z-50">
       <div className="max-w-7xl mx-auto px-6 h-[90px] flex items-center justify-between">
         {/* Logo */}
         <Link to="/">
           <img
             src="/Logo.png"
             alt="Grupo FARAT Logo"
-            className="h-14 md:h-36 md:mt-4 w-auto object-contain"
+            className="h-28 md:h-36 md:mt-4 w-auto object-contain"
           />
         </Link>
 
@@ -48,11 +50,27 @@ const Navbar = () => {
           </li>
 
           {/* Productos segundo */}
-          <li className="relative group">
-            <button className="capitalize text-sm font-medium tracking-wide text-white/70 border-transparent border-b-2 group-hover:text-white group-hover:border-[#40AEEF] transition">
+          <li
+            className="relative"
+            onMouseEnter={() => {
+              if (closeTimeout.current) clearTimeout(closeTimeout.current);
+              setProductsOpen(true);
+            }}
+            onMouseLeave={() => {
+              closeTimeout.current = setTimeout(
+                () => setProductsOpen(false),
+                350
+              );
+            }}
+          >
+            <button className="capitalize text-sm font-medium tracking-wide text-white/70 border-transparent border-b-2 transition-all group-hover:text-white group-hover:border-[#40AEEF]">
               Productos
             </button>
-            <ul className="absolute top-full left-0 bg-[#1C1C1C] border border-white/10 shadow-md rounded-md mt-2 w-52 hidden group-hover:block z-50">
+            <ul
+              className={`absolute top-full left-0 bg-[#1C1C1C] border border-white/10 shadow-md rounded-md mt-2 w-52 z-50 transition-opacity duration-200 ${
+                productsOpen ? "block opacity-100" : "hidden opacity-0"
+              }`}
+            >
               {productLinks.map(({ path, label }) => (
                 <li key={path}>
                   <Link
@@ -118,7 +136,7 @@ const Navbar = () => {
             <li>
               <button
                 onClick={() => setSubOpen(!subOpen)}
-                className="block capitalize text-sm font-medium tracking-wide border-b py-2 text-white/70 hover:text-white hover:border-[#40AEEF] transition w-full text-left"
+                className="block capitalize text-sm font-medium tracking-wide border-b py-4 text-white/70 hover:text-white hover:border-[#40AEEF] transition w-full text-left"
               >
                 Productos
               </button>

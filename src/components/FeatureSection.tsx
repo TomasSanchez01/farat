@@ -21,11 +21,11 @@ const FeatureSection = () => {
         </div>
 
         {/* Imagen */}
-        <div className="w-full">
+        <div className="w-full flex justify-center">
           <img
-            src="/products/fritera-industrial.jpg" // tu imagen real
+            src="/fritera-industrial.jpg"
             alt="Producto profesional"
-            className="w-full h-auto object-contain rounded-md shadow-lg"
+            className="max-w-[500px] w-full h-auto object-contain rounded-md shadow-lg"
           />
         </div>
       </div>

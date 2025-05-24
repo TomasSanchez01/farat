@@ -3,7 +3,7 @@ const ArchitectureSection = () => {
     <section className="relative h-[600px] w-full text-white">
       {/* Fondo imagen */}
       <img
-        src="/bg/desarrollos.jpg" // cambialo por tu imagen real
+        src="/cocina.avif" // cambialo por tu imagen real
         alt="Desarrollos"
         className="absolute inset-0 w-full h-full object-cover"
       />
