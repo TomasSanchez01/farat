@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const products = [
   {
     name: "Cocina",
@@ -42,12 +44,12 @@ const ProductShowcase = () => {
               <p className="text-white text-2xl font-bold font-mono">
                 {product.model}
               </p>
-              <a
-                href={product.link}
+              <Link
+                to={product.link}
                 className="mt-4 inline-block border border-white text-white text-sm px-5 py-2 rounded-full hover:bg-[#40AEEF] hover:text-black transition"
               >
                 Ver más &gt;
-              </a>
+              </Link>
             </div>
           </div>
         ))}
