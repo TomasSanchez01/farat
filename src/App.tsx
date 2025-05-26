@@ -16,8 +16,8 @@ function App() {
         <Route path="/nosotros" element={<Nosotros />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/Cocina4hornallas" element={<Cocina4hornallas />} />
-        <Route path="/productos/multiple-eco" element={<MultipleEco />} />
-        <Route path="/productos/multiple-fun" element={<MultipleFun />} />
+        <Route path="/multiple-eco" element={<MultipleEco />} />
+        <Route path="/multiple-fun" element={<MultipleFun />} />
         {/* Puedes agregar más rutas aquí */}
       </Routes>
     </Router>

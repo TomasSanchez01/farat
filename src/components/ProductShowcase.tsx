@@ -9,13 +9,13 @@ const products = [
     name: "Cocina",
     model: "Multiple ECO",
     image: "multipleeco.png",
-    link: "/productos/multiple-eco",
+    link: "/multiple-eco",
   },
   {
     name: "Cocina",
     model: "Multiple FUN",
     image: "multiplefun.png",
-    link: " /productos/multiple-fun",
+    link: "/multiple-fun",
   },
 ];
 

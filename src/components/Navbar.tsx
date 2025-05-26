@@ -17,8 +17,8 @@ const Navbar = () => {
 
   const productLinks = [
     { path: "/Cocina4hornallas", label: "Cocina 4 Hornallas" },
-    { path: "/productos/multiple-eco", label: "Multiple ECO" },
-    { path: "/productos/multiple-fun", label: "Multiple FUN" },
+    { path: "multiple-eco", label: "Multiple ECO" },
+    { path: "/multiple-fun", label: "Multiple FUN" },
   ];
 
   return (
