@@ -51,17 +51,17 @@ const Footer = () => {
         {/* Información de contacto */}
         <div className="text-sm space-y-5">
           <div>
-            <p className="font-semibold text-[#40AEEF]">ROSARIO:</p>
-            <p>Ovidio Lagos 5843</p>
-            <p>+54 (0341) 462 2626</p>
+            <p className="font-semibold text-[#40AEEF]">Ciudad</p>
+            <p>Direccion</p>
+            <p>Telefono</p>
           </div>
           <div>
             <p className="font-semibold text-[#40AEEF]">SECTOR REPUESTOS:</p>
-            <p>0341 462 2424 (Interno 1035)</p>
+            <p>Telefono</p>
           </div>
           <div>
             <p className="font-semibold text-[#40AEEF]">POSTVENTAS:</p>
-            <p>0810-888-6673</p>
+            <p>Telefono</p>
           </div>
         </div>
       </div>
